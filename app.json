@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "ilicosCloud",
+    "slug": "ilicoscloud-ios",
+    "version": "1.10.8",
+    "orientation": "portrait",
+    "icon": "./assets/ilicos-logo.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/ilicos-logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F8F9FA"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ilicos.cloud.ios",
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true,
+          "NSAllowsLocalNetworking": true
+        },
+        "NSLocalNetworkUsageDescription": "ilicosCloud se connecte à l'instance locale de votre résidence et aux caméras d'interphone."
+      }
+    },
+    "plugins": [
+      "expo-secure-store"
+    ]
+  }
+}
